@@ -10,3 +10,5 @@ Please add a link to your project deconstruction below. Follow the format of the
 * Uriel Zarate -- LED via Raspberry Pi 3 (https://github.com/uzarate/hw1)
 
 * Uriel Zarate -- Midi Something (https://github.com/uzarate/MidiSomething)
+
+* Troy Hughes -- https://github.com/thughescca/Advanced-Programming-and-Electronics

@@ -6,3 +6,7 @@ Please add a link to your project deconstruction below. Follow the format of the
 
 
 * Dhruvee Tyagi -- Capacitive Touch (https://github.com/Dhruvee/CapacitiveTouch)
+
+* Uriel Zarate -- LED via Raspberry Pi 3 (https://github.com/uzarate/hw1)
+
+* Uriel Zarate -- Midi Something (https://github.com/uzarate/MidiSomething)

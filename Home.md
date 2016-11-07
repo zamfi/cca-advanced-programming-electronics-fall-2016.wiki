@@ -12,3 +12,7 @@ Please add a link to your project deconstruction below. Follow the format of the
 * Uriel Zarate -- Midi Something (https://github.com/uzarate/MidiSomething)
 
 * Troy Hughes -- https://github.com/thughescca/Advanced-Programming-and-Electronics
+
+* Caroline Crandall -- Photon + Neopixel Matrix (https://github.com/carocrandall/Photon-neopixel)
+
+* Caroline Crandall -- News API's (https://github.com/carocrandall/News-APIs) 

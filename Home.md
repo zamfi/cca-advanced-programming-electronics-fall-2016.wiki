@@ -7,7 +7,6 @@ Please add a link to your project deconstruction below. Follow the format of the
 
 * [Example Project -- a 4D reconstruction of antique robotics ironing boards](http://example.com) -- by J.D. Zamfirescu
 
-
 * Dhruvee Tyagi -- Capacitive Touch (https://github.com/Dhruvee/CapacitiveTouch)
 
 * Uriel Zarate -- LED via Raspberry Pi 3 (https://github.com/uzarate/hw1)
@@ -22,7 +21,7 @@ Please add a link to your project deconstruction below. Follow the format of the
 
 * Nathaniel Smith & Kailen Swain: 1D Position Via Stair Light Modular Components Using Ir Photosensitivity (https://github.com/NathanielCSmith/AdvP-E_Proj_2_StairAware)
 
-*Kailen Swain -- Leaflet (https://github.com/DerpyStudent/CCA-Adv-Programming-2016)
+* Kailen Swain -- Leaflet (https://github.com/DerpyStudent/CCA-Adv-Programming-2016)
 
 * Arash Sedaghatkamal --Video Mapping Through Processing To Simple BW Pixels (https://github.com/asedaghatkamal/hw1) 
 

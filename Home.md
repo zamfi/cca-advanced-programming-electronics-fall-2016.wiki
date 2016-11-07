@@ -19,6 +19,6 @@ Please add a link to your project deconstruction below. Follow the format of the
 
 * Caroline Crandall -- News API's (https://github.com/carocrandall/News-APIs) 
 
-* Arash Kamal --Video Mapping Through Processing To Simple BW Pixels () 
+* Arash Sedaghatkamal --Video Mapping Through Processing To Simple BW Pixels (https://github.com/asedaghatkamal/hw1) 
 
-* Arash Kamal --Cam to Servo ()
+* Arash Sedaghatkamal --Controlling A Stepper Motor wit Arduino UNO and Potentiometer (https://github.com/asedaghatkamal/Controlling-A-Stepper-Motor-wit-Arduino-UNO-and-Potentiometer)

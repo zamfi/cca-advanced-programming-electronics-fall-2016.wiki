@@ -1,5 +1,8 @@
 # Advanced Programming & Electronics at CCA, Fall 2016
 
+[Project Proposal Template](https://github.com/zamfi/cca-programming-electronics-fall-2016-monday/blob/master/project-template.md) 
+[Sample Project Proposal](https://github.com/zamfi/cca-programming-electronics-fall-2016-monday/blob/master/sample-proposal.md)
+
 Please add a link to your project deconstruction below. Follow the format of the example link.
 
 * [Example Project -- a 4D reconstruction of antique robotics ironing boards](http://example.com) -- by J.D. Zamfirescu

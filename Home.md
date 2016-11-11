@@ -4,7 +4,7 @@
 
 [Sample Project Proposal](https://github.com/zamfi/cca-programming-electronics-fall-2016-monday/blob/master/sample-proposal.md)
 
-* Dhruvee Tyagi -- Project proposal (https://github.com/Dhruvee/Creating-a-capacitive-touch-screen-using- conductive-fabric)
+* Dhruvee Tyagi -- Project proposal (https://github.com/Dhruvee/Creating-a-capacitive-touch-screen-using-conductive-fabric)
 
 Please add a link to your project deconstruction below. Follow the format of the example link.
 

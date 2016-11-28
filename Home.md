@@ -22,6 +22,10 @@ Please add a link to your project deconstruction below. Follow the format of the
 
 * Caroline Crandall -- News API's (https://github.com/carocrandall/News-APIs) 
 
+* Colin Swenson -- Instagram Pull (https://github.com/colswens/hw1/tree/master)
+
+* Colin Swenson -- Photo + Neopixel (Web side) (https://github.com/colswens/NeoPixel)
+
 * Nathaniel Smith & Kailen Swain: 1D Position Via Stair Light Modular Components Using Ir Photosensitivity (https://github.com/NathanielCSmith/AdvP-E_Proj_2_StairAware)
 
 * Kailen Swain -- Leaflet (https://github.com/DerpyStudent/CCA-Adv-Programming-2016)
